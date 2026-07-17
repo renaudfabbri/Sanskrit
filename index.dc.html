@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Le Refuge du Rishi — Apprendre le sanskrit</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;0,700;1,500&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&amp;family=Tiro+Devanagari+Sanskrit&amp;family=Noto+Serif+Devanagari:wght@400;600&amp;display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;padding:0;background:#F7F4EB;}
+body{font-family:'Source Serif 4',Georgia,serif;color:#2F4257;-webkit-font-smoothing:antialiased;}
+a{color:#A5701C;}
+a:hover{color:#7C5310;}
+::selection{background:#F2D9A8;}
+</style>
+</helmet>
+<div style="min-height:100vh;background:#F7F4EB;font-family:'Source Serif 4',Georgia,serif;color:#2F4257;">
+  <header style="position:sticky;top:0;z-index:50;background:rgba(247,244,235,.94);backdrop-filter:blur(8px);border-bottom:1px solid #E7DCC1;">
+    <div style="max-width:1100px;margin:0 auto;padding:12px 28px;display:flex;align-items:center;gap:14px;">
+      <a href="index.dc.html" style="display:flex;align-items:center;gap:12px;text-decoration:none;">
+        <img src="assets/logo.png" alt="Le Refuge du Rishi — Ganesha" style="height:48px;width:auto;display:block;">
+        <span style="display:flex;flex-direction:column;line-height:1.15;">
+          <span style="font-family:'EB Garamond',serif;font-weight:700;font-size:20px;color:#2F4257;letter-spacing:.01em;">Le Refuge du Rishi</span>
+          <span style="font-size:10.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#A5701C;">Apprendre le sanskrit</span>
+        </span>
+      </a>
+      <nav style="margin-left:auto;display:flex;align-items:center;gap:22px;font-size:15px;">
+        <a href="#methode" style="text-decoration:none;color:#5E6F80;">La méthode</a>
+        <a href="#sommaire" style="text-decoration:none;color:#5E6F80;">Sommaire</a>
+        <a href="#annexes" style="text-decoration:none;color:#5E6F80;">Annexes</a>
+        <a href="chapitre-01.dc.html" style="text-decoration:none;background:#E3A23C;color:#3A2A08;font-weight:600;padding:9px 18px;border-radius:999px;font-size:14.5px;" style-hover="background:#D19230;">Chapitre 1 →</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div style="max-width:1100px;margin:0 auto;padding:60px 28px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:52px;align-items:center;">
+      <div style="display:flex;flex-direction:column;gap:20px;">
+        <div style="display:flex;flex-direction:column;gap:4px;">
+          <span lang="sa" style="font-family:'Tiro Devanagari Sanskrit','Noto Serif Devanagari',serif;font-size:19px;color:#A5701C;">॥ माण्डूक्योपनिषद् ॥</span>
+          <span style="font-style:italic;font-size:14px;color:#8A8064;">māṇḍūkyopaniṣad · les kārikās de gauḍapāda</span>
+        </div>
+        <h1 style="margin:0;font-family:'EB Garamond',serif;font-weight:600;font-size:46px;line-height:1.07;color:#2F4257;text-wrap:balance;">Apprendre le sanskrit avec la Māṇḍūkya Upaniṣad</h1>
+        <p style="margin:0;font-size:17.5px;line-height:1.65;color:#5E6F80;max-width:56ch;text-wrap:pretty;">Une méthode complète et progressive : de la découverte de l'alphabet devanāgarī jusqu'à la lecture autonome des textes, guidée d'un bout à l'autre par la plus brève — et la plus dense — des Upaniṣad, et par les strophes de Gauḍapāda, dans la fidélité au Vedānta Advaita traditionnel.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;">
+          <span style="font-size:13px;font-weight:600;color:#7C5310;background:#F4E7C8;border:1px solid #E7D5A8;border-radius:999px;padding:5px 12px;">20 chapitres + 3 annexes</span>
+          <span style="font-size:13px;font-weight:600;color:#7C5310;background:#F4E7C8;border:1px solid #E7D5A8;border-radius:999px;padding:5px 12px;">Débutant → intermédiaire</span>
+          <span style="font-size:13px;font-weight:600;color:#7C5310;background:#F4E7C8;border:1px solid #E7D5A8;border-radius:999px;padding:5px 12px;">Devanāgarī + IAST partout</span>
+          <span style="font-size:13px;font-weight:600;color:#7C5310;background:#F4E7C8;border:1px solid #E7D5A8;border-radius:999px;padding:5px 12px;">Questionnaires auto-corrigés</span>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:6px;">
+          <a href="chapitre-01.dc.html" style="text-decoration:none;background:#E3A23C;color:#3A2A08;font-weight:700;padding:14px 26px;border-radius:12px;font-size:16.5px;box-shadow:0 10px 24px -12px rgba(163,112,28,.55);" style-hover="background:#D19230;">Commencer — Chapitre 1</a>
+          <a href="#sommaire" style="text-decoration:none;color:#7C5310;font-weight:600;padding:14px 22px;border-radius:12px;font-size:16.5px;border:1px solid #DCC998;background:#FDFAF1;" style-hover="background:#F6EFDC;">Voir le sommaire</a>
+        </div>
+      </div>
+      <figure style="margin:0;display:flex;flex-direction:column;gap:10px;">
+        <img src="assets/hero.jpg" alt="Un paṇḍit copiant la Māṇḍūkya Upaniṣad et les Kārikās" style="width:100%;height:auto;display:block;border-radius:16px;border:1px solid #E4D6B4;box-shadow:0 30px 60px -30px rgba(63,47,14,.4);">
+        <figcaption style="font-size:13px;font-style:italic;color:#8A8064;text-align:center;">La transmission du texte : l'Upaniṣad et ses kārikās, copiées à la main.</figcaption>
+      </figure>
+    </div>
+
+    <div style="border-top:1px solid #E7DCC1;border-bottom:1px solid #E7DCC1;background:#F1EBDC;margin-top:36px;">
+      <div style="max-width:1100px;margin:0 auto;padding:34px 28px;display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;">
+        <div lang="sa" style="font-family:'Tiro Devanagari Sanskrit','Noto Serif Devanagari',serif;font-size:34px;color:#2F4257;">अयमात्मा ब्रह्म</div>
+        <div style="font-style:italic;font-size:16px;color:#A5701C;">ayam ātmā brahma</div>
+        <div style="font-size:15px;color:#5E6F80;">« Ce Soi est brahman. » — Māṇḍūkya Upaniṣad, mantra 2</div>
+      </div>
+    </div>
+
+    <section id="methode" style="max-width:1100px;margin:0 auto;padding:64px 28px 8px;scroll-margin-top:90px;">
+      <span style="font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#A5701C;">La méthode</span>
+      <h2 style="margin:8px 0 0;font-family:'EB Garamond',serif;font-weight:600;font-size:32px;color:#2F4257;">Un seul corpus, tout le sanskrit</h2>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:26px;">
+        <div style="background:#FFFDF6;border:1px solid #E7DCC1;border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:10px;">
+          <span lang="sa" style="width:46px;height:46px;border-radius:999px;background:#F1EBDC;color:#A5701C;display:flex;align-items:center;justify-content:center;font-family:'Tiro Devanagari Sanskrit','Noto Serif Devanagari',serif;font-size:24px;">ॐ</span>
+          <h3 style="margin:0;font-family:'EB Garamond',serif;font-size:20px;font-weight:700;color:#2F4257;">Un fil rouge sacré</h3>
+          <p style="margin:0;font-size:15px;line-height:1.6;color:#5E6F80;">Tout le vocabulaire, la grammaire et les exemples sont tirés des 12 mantras de l'Upaniṣad et des 215 kārikās — on apprend la langue en fréquentant le texte lui-même.</p>
+        </div>
+        <div style="background:#FFFDF6;border:1px solid #E7DCC1;border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:10px;">
+          <span lang="sa" style="width:46px;height:46px;border-radius:999px;background:#F1EBDC;color:#A5701C;display:flex;align-items:center;justify-content:center;font-family:'Tiro Devanagari Sanskrit','Noto Serif Devanagari',serif;font-size:24px;">अ</span>
+          <h3 style="margin:0;font-family:'EB Garamond',serif;font-size:20px;font-weight:700;color:#2F4257;">De zéro au texte</h3>
+          <p style="margin:0;font-size:15px;line-height:1.6;color:#5E6F80;">Aucun prérequis : l'alphabet d'abord, puis le nom, le verbe, le sandhi et les composés — jusqu'à lire l'Upaniṣad mot à mot au chapitre 20.</p>
+        </div>
+        <div style="background:#FFFDF6;border:1px solid #E7DCC1;border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:10px;">
+          <span lang="sa" style="width:46px;height:46px;border-radius:999px;background:#F1EBDC;color:#A5701C;display:flex;align-items:center;justify-content:center;font-family:'Tiro Devanagari Sanskrit','Noto Serif Devanagari',serif;font-size:24px;">॥</span>
+          <h3 style="margin:0;font-family:'EB Garamond',serif;font-size:20px;font-weight:700;color:#2F4257;">Translittération partout</h3>
+          <p style="margin:0;font-size:15px;line-height:1.6;color:#5E6F80;">Chaque passage en devanāgarī est accompagné de sa translittération IAST et de sa traduction française — on n'est jamais perdu.</p>
+        </div>
+        <div style="background:#FFFDF6;border:1px solid #E7DCC1;border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:10px;">
+          <span style="width:46px;height:46px;border-radius:999px;background:#F1EBDC;color:#A5701C;display:flex;align-items:center;justify-content:center;font-family:'EB Garamond',serif;font-size:24px;font-weight:700;">?</span>
+          <h3 style="margin:0;font-family:'EB Garamond',serif;font-size:20px;font-weight:700;color:#2F4257;">Acquis vérifiés</h3>
+          <p style="margin:0;font-size:15px;line-height:1.6;color:#5E6F80;">Chaque chapitre se clôt par un questionnaire — vrai/faux, choix multiples, textes à trous — remélangé à chaque tentative. Aucun résultat n'est transmis.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="sommaire" style="max-width:1100px;margin:0 auto;padding:64px 28px 8px;scroll-margin-top:90px;">
+      <span style="font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#A5701C;">Sommaire</span>
+      <h2 style="margin:8px 0 0;font-family:'EB Garamond',serif;font-weight:600;font-size:32px;color:#2F4257;">Vingt chapitres, quatre étapes</h2>
+      <p style="margin:12px 0 0;font-size:16px;line-height:1.6;color:#5E6F80;max-width:70ch;text-wrap:pretty;">Tous les chapitres sont disponibles. Chacun se clôt par un questionnaire portant uniquement sur la langue — questions et réponses remélangées à chaque tentative.</p>
+      <div style="margin-top:28px;display:flex;flex-direction:column;gap:22px;">
+        <div style="background:#FFFDF6;border:1px solid #E7DCC1;border-radius:16px;overflow:hidden;">
+          <div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;padding:16px 22px;border-bottom:1px solid #EFE5CC;background:#FBF7EA;">
+            <h3 style="margin:0;font-family:'EB Garamond',serif;font-size:21px;font-weight:700;color:#2F4257;">Partie I — Découvrir</h3>
+            <span style="font-size:13.5px;color:#8A8064;">L'écriture et les sons · chapitres 1–5</span>
+          </div>
+<a href="chapitre-01.dc.html" style="display:grid;grid-template-columns:56px 1fr auto;gap:14px;align-items:center;padding:14px 22px;text-decoration:none;color:inherit;" style-hover="background:#FBF7EA;">
+<span lang="sa" style="width:44px;height:44px;border-radius:999px;border:1px solid #E3C88E;color:#7C5310;display:flex;align-items:center;justify-content:center;font-family:'Tiro Devanagari Sanskrit','Noto Serif Devanagari',serif;font-size:20px;background:#FFFDF6;">१</span>
+<span style="display:flex;flex-direction:column;gap:2px;">
+<span style="font-family:'EB Garamond',serif;font-size:18.5px;font-weight:700;color:#2F4257;">Deux textes, une voie</span>
+<span style="font-size:14px;color:#5E6F80;">La Māṇḍūkya, les Kārikās — et la découverte de l'alphabet et de la prononciation</span>
+</span>
+<span style="font-size:12.5px;font-weight:700;color:#7C5310;background:#F4E7C8;border:1px solid #E7D5A8;border-radius:999px;padding:5px 12px;">Ouvrir →</span>
+</a>
+<a href="chapitre-02.dc.html" style="display:grid;grid-template-columns:56px 1fr auto;gap:14px;align-items:center;padding:14px 22px;border-top:1px solid #F1EAD6;text-decoration:none;color:inherit;" style-hover="background:#FBF7EA;">
+<span lang="sa" style="width:44px;height:44px;border-radius:999px;border:1px solid #E3C88E;color:#7C5310;display:flex;align-items:center;justify-content:center;font-family:'Tiro Devanagari Sanskrit','Noto Serif Devanagari',serif;font-size:20px;background:#FFFDF6;">२</span>
+<span style="display:flex;flex-direction:column;gap:2px;">
+<span style="font-family:'EB Garamond',serif;font-size:18.5px;font-weight:700;color:#2F4257;">Les voyelles (svara) et le signe ॐ</span>
+<span style="font-size:14px;color:#5E6F80;">Treize voyelles, mātrā, anusvāra et visarga — lire ses premières syllabes</span>
+</span>
+<span style="font-size:12.5px;font-weight:700;color:#7C5310;background:#F4E7C8;border:1px solid #E7D5A8;border-radius:999px;padding:5px 12px;">Ouvrir →</span>
+</a>
+<a href="chapitre-03.dc.html" style="display:grid;grid-template-columns:56px 1fr auto;gap:14px;align-items:center;padding:14px 22px;border-top:1px solid #F1EAD6;text-decoration:none;color:inherit;" style-hover="background:#FBF7EA;">
+<span lang="sa" style="width:44px;height:44px;border-radius:999px;border:1px solid #E3C88E;color:#7C5310;display:flex;align-items:center;justify-content:center;font-family:'Tiro Devanagari Sanskrit','Noto Serif Devanagari',serif;font-size:20px;background:#FFFDF6;">३</span>
+<span style="display:flex;flex-direction:column;gap:2px;">
+<span style="font-family:'EB Garamond',serif;font-size:18.5px;font-weight:700;color:#2F4257;">Les consonnes I — les cinq varga</span>
+<span style="font-size:14px;color:#5E6F80;">Vingt-cinq occlusives classées par point d'articulation, de क à म</span>
+</span>
+<span style="font-size:12.5px;font-weight:700;color:#7C5310;background:#F4E7C8;border:1px solid #E7D5A8;border-radius:999px;padding:5px 12px;">Ouvrir →</span>
+</a>
+<a href="chapitre-04.dc.html" style="display:grid;grid-template-columns:56px 1fr auto;gap:14px;align-items:center;padding:14px 22px;border-top:1px solid #F1EAD6;text-decoration:none;color:inherit;" style-hover="background:#FBF7EA;">
+<span lang="sa" style="width:44px;height:44px;border-radius:999px;border:1px solid #E3C88E;color:#7C5310;display:flex;align-items:center;justify-content:center;font-family:'Tiro Devanagari Sanskrit','Noto Serif Devanagari',serif;font-size:20px;background:#FFFDF6;">४</span>
+<span style="display:flex;flex-direction:column;gap:2px;">
+<span style="font-family:'EB Garamond',serif;font-size:18.5px;font-weight:700;color:#2F4257;">Les consonnes II — semi-voyelles et sifflantes</span>
+<span style="font-size:14px;color:#5E6F80;">य र ल व, श ष स, ह ; le virāma et l'avagraha</span>
+</span>
+<span style="font-size:12.5px;font-weight:700;color:#7C5310;background:#F4E7C8;border:1px solid #E7D5A8;border-radius:999px;padding:5px 12px;">Ouvrir →</span>
+</a>
+<a href="chapitre-05.dc.html" style="display:grid;grid-template-columns:56px 1fr auto;gap:14px;align-items:center;padding:14px 22px;border-top:1px solid #F1EAD6;text-decoration:none;color:inherit;" style-hover="background:#FBF7EA;">
+<span lang="sa" style="width:44px;height:44px;border-radius:999px;border:1px solid #E3C88E;color:#7C5310;display:flex;align-items:center;justify-content:center;font-family:'Tiro Devanagari Sanskrit','Noto Serif Devanagari',serif;font-size:20px;background:#FFFDF6;">५</span>
+<span style="display:flex;flex-direction:column;gap:2px;">
+<span style="font-family:'EB Garamond',serif;font-size:18.5px;font-weight:700;color:#2F4257;">Ligatures et récitation</span>
+<span style="font-size:14px;color:#5E6F80;">Les conjointes (saṃyoga) — le mantra 1 lu syllabe par syllabe</span>
+</span>
+<span style="font-size:12.5px;font-weight:700;color:#7C5310;background:#F4E7C8;border:1px solid #E7D5A8;border-radius:999px;padding:5px 12px;">Ouvrir →</span>
+</a>
+        </div>
+        <div style="background:#FFFDF6;border:1px solid #E7DCC1;border-radius:16px;overflow:hidden;">
+          <div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;padding:16px 22px;border-bottom:1px solid #EFE5CC;background:#FBF7EA;">
+            <h3 style="margin:0;font-family:'EB Garamond',serif;font-size:21px;font-weight:700;color:#2F4257;">Partie II — Fonder</h3>
+            <span style="font-size:13.5px;color:#8A8064;">Le nom et la phrase · chapitres 6–10</span>
+          </div>
+<a href="chapitre-06.dc.html" style="display:grid;grid-template-columns:56px 1fr auto;gap:14px;align-items:center;padding:14px 22px;text-decoration:none;color:inherit;" style-hover="background:#FBF7EA;">
+<span lang="sa" style="width:44px;height:44px;border-radius:999px;border:1px solid #E3C88E;color:#7C5310;display:flex;align-items:center;justify-content:center;font-family:'Tiro Devanagari Sanskrit','Noto Serif Devanagari',serif;font-size:20px;background:#FFFDF6;">६</span>
+<span style="display:flex;flex-direction:column;gap:2px;">
+<span style="font-family:'EB Garamond',serif;font-size:18.5px;font-weight:700;color:#2F4257;">La phrase nominale</span>
+<span style="font-size:14px;color:#5E6F80;">ayam ātmā brahma : genre, nombre et la carte des huit cas</span>
+</span>
+<span style="font-size:12.5px;font-weight:700;color:#7C5310;background:#F4E7C8;border:1px solid #E7D5A8;border-radius:999px;padding:5px 12px;">Ouvrir →</span>
+</a>
+<a href="chapitre-07.dc.html" style="display:grid;grid-template-columns:56px 1fr auto;gap:14px;align-items:center;padding:14px 22px;border-top:1px solid #F1EAD6;text-decoration:none;color:inherit;" style-hover="background:#FBF7EA;">
+<span lang="sa" style="width:44px;height:44px;border-radius:999px;border:1px solid #E3C88E;color:#7C5310;display:flex;align-items:center;justify-content:center;font-family:'Tiro Devanagari Sanskrit','Noto Serif Devanagari',serif;font-size:20px;background:#FFFDF6;">७</span>
+<span style="display:flex;flex-direction:column;gap:2px;">
+<span style="font-family:'EB Garamond',serif;font-size:18.5px;font-weight:700;color:#2F4257;">La déclinaison en -a (1)</span>
+<span style="font-size:14px;color:#5E6F80;">Nominatif, accusatif, vocatif du masculin et du neutre</span>
+</span>
+<span style="font-size:12.5px;font-weight:700;color:#7C5310;background:#F4E7C8;border:1px solid #E7D5A8;border-radius:999px;padding:5px 12px;">Ouvrir →</span>
+</a>
+<a href="chapitre-08.dc.html" style="display:grid;grid-template-columns:56px 1fr auto;gap:14px;align-items:center;padding:14px 22px;border-top:1px solid #F1EAD6;text-decoration:none;color:inherit;" style-hover="background:#FBF7EA;">
+<span lang="sa" style="width:44px;height:44px;border-radius:999px;border:1px solid #E3C88E;color:#7C5310;display:flex;align-items:center;justify-content:center;font-family:'Tiro Devanagari Sanskrit','Noto Serif Devanagari',serif;font-size:20px;background:#FFFDF6;">८</span>
+<span style="display:flex;flex-direction:column;gap:2px;">
+<span style="font-family:'EB Garamond',serif;font-size:18.5px;font-weight:700;color:#2F4257;">La déclinaison en -a (2)</span>
+<span style="font-size:14px;color:#5E6F80;">De l'instrumental au locatif : les cas obliques</span>
+</span>
+<span style="font-size:12.5px;font-weight:700;color:#7C5310;background:#F4E7C8;border:1px solid #E7D5A8;border-radius:999px;padding:5px 12px;">Ouvrir →</span>
+</a>
+<a href="chapitre-09.dc.html" style="display:grid;grid-template-columns:56px 1fr auto;gap:14px;align-items:center;padding:14px 22px;border-top:1px solid #F1EAD6;text-decoration:none;color:inherit;" style-hover="background:#FBF7EA;">
+<span lang="sa" style="width:44px;height:44px;border-radius:999px;border:1px solid #E3C88E;color:#7C5310;display:flex;align-items:center;justify-content:center;font-family:'Tiro Devanagari Sanskrit','Noto Serif Devanagari',serif;font-size:20px;background:#FFFDF6;">९</span>
+<span style="display:flex;flex-direction:column;gap:2px;">
+<span style="font-family:'EB Garamond',serif;font-size:18.5px;font-weight:700;color:#2F4257;">Pronoms et démonstratifs</span>
+<span style="font-size:14px;color:#5E6F80;">tad, etad, idam, sarva — l'ossature des phrases de l'Upaniṣad</span>
+</span>
+<span style="font-size:12.5px;font-weight:700;color:#7C5310;background:#F4E7C8;border:1px solid #E7D5A8;border-radius:999px;padding:5px 12px;">Ouvrir →</span>
+</a>
+<a href="chapitre-10.dc.html" style="display:grid;grid-template-columns:56px 1fr auto;gap:14px;align-items:center;padding:14px 22px;border-top:1px solid #F1EAD6;text-decoration:none;color:inherit;" style-hover="background:#FBF7EA;">
+<span lang="sa" style="width:44px;height:44px;border-radius:999px;border:1px solid #E3C88E;color:#7C5310;display:flex;align-items:center;justify-content:center;font-family:'Tiro Devanagari Sanskrit','Noto Serif Devanagari',serif;font-size:20px;background:#FFFDF6;">१०</span>
+<span style="display:flex;flex-direction:column;gap:2px;">
+<span style="font-family:'EB Garamond',serif;font-size:18.5px;font-weight:700;color:#2F4257;">Thèmes en -ā, -i, -u</span>
+<span style="font-size:14px;color:#5E6F80;">māyā, śānti, guru — les déclinaisons féminines et légères</span>
+</span>
+<span style="font-size:12.5px;font-weight:700;color:#7C5310;background:#F4E7C8;border:1px solid #E7D5A8;border-radius:999px;padding:5px 12px;">Ouvrir →</span>
+</a>
+        </div>
+        <div style="background:#FFFDF6;border:1px solid #E7DCC1;border-radius:16px;overflow:hidden;">
+          <div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;padding:16px 22px;border-bottom:1px solid #EFE5CC;background:#FBF7EA;">
+            <h3 style="margin:0;font-family:'EB Garamond',serif;font-size:21px;font-weight:700;color:#2F4257;">Partie III — Approfondir</h3>
+            <span style="font-size:13.5px;color:#8A8064;">Le verbe et le sandhi · chapitres 11–15</span>
+          </div>
+<a href="chapitre-11.dc.html" style="display:grid;grid-template-columns:56px 1fr auto;gap:14px;align-items:center;padding:14px 22px;text-decoration:none;color:inherit;" style-hover="background:#FBF7EA;">
+<span lang="sa" style="width:44px;height:44px;border-radius:999px;border:1px solid #E3C88E;color:#7C5310;display:flex;align-items:center;justify-content:center;font-family:'Tiro Devanagari Sanskrit','Noto Serif Devanagari',serif;font-size:20px;background:#FFFDF6;">११</span>
+<span style="display:flex;flex-direction:column;gap:2px;">
+<span style="font-family:'EB Garamond',serif;font-size:18.5px;font-weight:700;color:#2F4257;">Le verbe au présent</span>
+<span style="font-size:14px;color:#5E6F80;">bhavati, paśyati, kalpayati — les classes 1, 4, 6 et 10</span>
+</span>
+<span style="font-size:12.5px;font-weight:700;color:#7C5310;background:#F4E7C8;border:1px solid #E7D5A8;border-radius:999px;padding:5px 12px;">Ouvrir →</span>
+</a>
+<a href="chapitre-12.dc.html" style="display:grid;grid-template-columns:56px 1fr auto;gap:14px;align-items:center;padding:14px 22px;border-top:1px solid #F1EAD6;text-decoration:none;color:inherit;" style-hover="background:#FBF7EA;">
+<span lang="sa" style="width:44px;height:44px;border-radius:999px;border:1px solid #E3C88E;color:#7C5310;display:flex;align-items:center;justify-content:center;font-family:'Tiro Devanagari Sanskrit','Noto Serif Devanagari',serif;font-size:20px;background:#FFFDF6;">१२</span>
+<span style="display:flex;flex-direction:column;gap:2px;">
+<span style="font-family:'EB Garamond',serif;font-size:18.5px;font-weight:700;color:#2F4257;">Imparfait, moyen et « être »</span>
+<span style="font-size:14px;color:#5E6F80;">as et bhū, voix active et voix moyenne ; le récit au passé</span>
+</span>
+<span style="font-size:12.5px;font-weight:700;color:#7C5310;background:#F4E7C8;border:1px solid #E7D5A8;border-radius:999px;padding:5px 12px;">Ouvrir →</span>
+</a>
+<a href="chapitre-13.dc.html" style="display:grid;grid-template-columns:56px 1fr auto;gap:14px;align-items:center;padding:14px 22px;border-top:1px solid #F1EAD6;text-decoration:none;color:inherit;" style-hover="background:#FBF7EA;">
+<span lang="sa" style="width:44px;height:44px;border-radius:999px;border:1px solid #E3C88E;color:#7C5310;display:flex;align-items:center;justify-content:center;font-family:'Tiro Devanagari Sanskrit','Noto Serif Devanagari',serif;font-size:20px;background:#FFFDF6;">१३</span>
+<span style="display:flex;flex-direction:column;gap:2px;">
+<span style="font-family:'EB Garamond',serif;font-size:18.5px;font-weight:700;color:#2F4257;">Le sandhi vocalique</span>
+<span style="font-size:14px;color:#5E6F80;">tasya + upavyākhyānam → tasyopavyākhyānam : les fusions de voyelles</span>
+</span>
+<span style="font-size:12.5px;font-weight:700;color:#7C5310;background:#F4E7C8;border:1px solid #E7D5A8;border-radius:999px;padding:5px 12px;">Ouvrir →</span>
+</a>
+<a href="chapitre-14.dc.html" style="display:grid;grid-template-columns:56px 1fr auto;gap:14px;align-items:center;padding:14px 22px;border-top:1px solid #F1EAD6;text-decoration:none;color:inherit;" style-hover="background:#FBF7EA;">
+<span lang="sa" style="width:44px;height:44px;border-radius:999px;border:1px solid #E3C88E;color:#7C5310;display:flex;align-items:center;justify-content:center;font-family:'Tiro Devanagari Sanskrit','Noto Serif Devanagari',serif;font-size:20px;background:#FFFDF6;">१४</span>
+<span style="display:flex;flex-direction:column;gap:2px;">
+<span style="font-family:'EB Garamond',serif;font-size:18.5px;font-weight:700;color:#2F4257;">Sandhi des consonnes et du visarga</span>
+<span style="font-size:14px;color:#5E6F80;">yac ca, so 'yam, jāgaritasthāno : lire sans se perdre</span>
+</span>
+<span style="font-size:12.5px;font-weight:700;color:#7C5310;background:#F4E7C8;border:1px solid #E7D5A8;border-radius:999px;padding:5px 12px;">Ouvrir →</span>
+</a>
+<a href="chapitre-15.dc.html" style="display:grid;grid-template-columns:56px 1fr auto;gap:14px;align-items:center;padding:14px 22px;border-top:1px solid #F1EAD6;text-decoration:none;color:inherit;" style-hover="background:#FBF7EA;">
+<span lang="sa" style="width:44px;height:44px;border-radius:999px;border:1px solid #E3C88E;color:#7C5310;display:flex;align-items:center;justify-content:center;font-family:'Tiro Devanagari Sanskrit','Noto Serif Devanagari',serif;font-size:20px;background:#FFFDF6;">१५</span>
+<span style="display:flex;flex-direction:column;gap:2px;">
+<span style="font-family:'EB Garamond',serif;font-size:18.5px;font-weight:700;color:#2F4257;">Les composés I — tatpuruṣa et karmadhāraya</span>
+<span style="font-size:14px;color:#5E6F80;">jāgarita-sthāna, prajñāna-ghana, paramārtha : souder les mots</span>
+</span>
+<span style="font-size:12.5px;font-weight:700;color:#7C5310;background:#F4E7C8;border:1px solid #E7D5A8;border-radius:999px;padding:5px 12px;">Ouvrir →</span>
+</a>
+        </div>
+        <div style="background:#FFFDF6;border:1px solid #E7DCC1;border-radius:16px;overflow:hidden;">
+          <div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;padding:16px 22px;border-bottom:1px solid #EFE5CC;background:#FBF7EA;">
+            <h3 style="margin:0;font-family:'EB Garamond',serif;font-size:21px;font-weight:700;color:#2F4257;">Partie IV — Lire</h3>
+            <span style="font-size:13.5px;color:#8A8064;">Vers la lecture autonome · chapitres 16–20</span>
+          </div>
+<a href="chapitre-16.dc.html" style="display:grid;grid-template-columns:56px 1fr auto;gap:14px;align-items:center;padding:14px 22px;text-decoration:none;color:inherit;" style-hover="background:#FBF7EA;">
+<span lang="sa" style="width:44px;height:44px;border-radius:999px;border:1px solid #E3C88E;color:#7C5310;display:flex;align-items:center;justify-content:center;font-family:'Tiro Devanagari Sanskrit','Noto Serif Devanagari',serif;font-size:20px;background:#FFFDF6;">१६</span>
+<span style="display:flex;flex-direction:column;gap:2px;">
+<span style="font-family:'EB Garamond',serif;font-size:18.5px;font-weight:700;color:#2F4257;">Les composés II — bahuvrīhi et dvandva</span>
+<span style="font-size:14px;color:#5E6F80;">catuṣpāt, ekonaviṃśatimukha : les composés qui désignent autrui</span>
+</span>
+<span style="font-size:12.5px;font-weight:700;color:#7C5310;background:#F4E7C8;border:1px solid #E7D5A8;border-radius:999px;padding:5px 12px;">Ouvrir →</span>
+</a>
+<a href="chapitre-17.dc.html" style="display:grid;grid-template-columns:56px 1fr auto;gap:14px;align-items:center;padding:14px 22px;border-top:1px solid #F1EAD6;text-decoration:none;color:inherit;" style-hover="background:#FBF7EA;">
+<span lang="sa" style="width:44px;height:44px;border-radius:999px;border:1px solid #E3C88E;color:#7C5310;display:flex;align-items:center;justify-content:center;font-family:'Tiro Devanagari Sanskrit','Noto Serif Devanagari',serif;font-size:20px;background:#FFFDF6;">१७</span>
+<span style="display:flex;flex-direction:column;gap:2px;">
+<span style="font-family:'EB Garamond',serif;font-size:18.5px;font-weight:700;color:#2F4257;">Participes et absolutif</span>
+<span style="font-size:14px;color:#5E6F80;">bhūta, jāgrat, jñātvā — les formes qui condensent une proposition</span>
+</span>
+<span style="font-size:12.5px;font-weight:700;color:#7C5310;background:#F4E7C8;border:1px solid #E7D5A8;border-radius:999px;padding:5px 12px;">Ouvrir →</span>
+</a>
+<a href="chapitre-18.dc.html" style="display:grid;grid-template-columns:56px 1fr auto;gap:14px;align-items:center;padding:14px 22px;border-top:1px solid #F1EAD6;text-decoration:none;color:inherit;" style-hover="background:#FBF7EA;">
+<span lang="sa" style="width:44px;height:44px;border-radius:999px;border:1px solid #E3C88E;color:#7C5310;display:flex;align-items:center;justify-content:center;font-family:'Tiro Devanagari Sanskrit','Noto Serif Devanagari',serif;font-size:20px;background:#FFFDF6;">१८</span>
+<span style="display:flex;flex-direction:column;gap:2px;">
+<span style="font-family:'EB Garamond',serif;font-size:18.5px;font-weight:700;color:#2F4257;">Optatif, futur, passif</span>
+<span style="font-size:14px;color:#5E6F80;">bhavet, bhaviṣyati, ucyate — dire le possible, l'à-venir, le subi</span>
+</span>
+<span style="font-size:12.5px;font-weight:700;color:#7C5310;background:#F4E7C8;border:1px solid #E7D5A8;border-radius:999px;padding:5px 12px;">Ouvrir →</span>
+</a>
+<a href="chapitre-19.dc.html" style="display:grid;grid-template-columns:56px 1fr auto;gap:14px;align-items:center;padding:14px 22px;border-top:1px solid #F1EAD6;text-decoration:none;color:inherit;" style-hover="background:#FBF7EA;">
+<span lang="sa" style="width:44px;height:44px;border-radius:999px;border:1px solid #E3C88E;color:#7C5310;display:flex;align-items:center;justify-content:center;font-family:'Tiro Devanagari Sanskrit','Noto Serif Devanagari',serif;font-size:20px;background:#FFFDF6;">१९</span>
+<span style="display:flex;flex-direction:column;gap:2px;">
+<span style="font-family:'EB Garamond',serif;font-size:18.5px;font-weight:700;color:#2F4257;">Les noms consonantiques</span>
+<span style="font-size:14px;color:#5E6F80;">ātman, brahman, manas : décliner les mots de la métaphysique</span>
+</span>
+<span style="font-size:12.5px;font-weight:700;color:#7C5310;background:#F4E7C8;border:1px solid #E7D5A8;border-radius:999px;padding:5px 12px;">Ouvrir →</span>
+</a>
+<a href="chapitre-20.dc.html" style="display:grid;grid-template-columns:56px 1fr auto;gap:14px;align-items:center;padding:14px 22px;border-top:1px solid #F1EAD6;text-decoration:none;color:inherit;" style-hover="background:#FBF7EA;">
+<span lang="sa" style="width:44px;height:44px;border-radius:999px;border:1px solid #E3C88E;color:#7C5310;display:flex;align-items:center;justify-content:center;font-family:'Tiro Devanagari Sanskrit','Noto Serif Devanagari',serif;font-size:20px;background:#FFFDF6;">२०</span>
+<span style="display:flex;flex-direction:column;gap:2px;">
+<span style="font-family:'EB Garamond',serif;font-size:18.5px;font-weight:700;color:#2F4257;">Lecture intégrale de l'Upaniṣad</span>
+<span style="font-size:14px;color:#5E6F80;">Les douze mantras mot à mot — bilan de toute la grammaire</span>
+</span>
+<span style="font-size:12.5px;font-weight:700;color:#7C5310;background:#F4E7C8;border:1px solid #E7D5A8;border-radius:999px;padding:5px 12px;">Ouvrir →</span>
+</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="annexes" style="max-width:1100px;margin:0 auto;padding:64px 28px 72px;scroll-margin-top:90px;">
+      <span style="font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#A5701C;">Annexes</span>
+      <h2 style="margin:8px 0 0;font-family:'EB Garamond',serif;font-weight:600;font-size:32px;color:#2F4257;">Les outils de référence</h2>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:26px;">
+<a href="annexe-dictionnaire.dc.html" style="text-decoration:none;color:inherit;background:#FFFDF6;border:1px solid #E7DCC1;border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:8px;" style-hover="border-color:#E3A23C;">
+          <span lang="sa" style="font-family:'Tiro Devanagari Sanskrit','Noto Serif Devanagari',serif;font-size:23px;color:#A5701C;">शब्दकोशः</span>
+          <span style="font-style:italic;font-size:13.5px;color:#8A8064;">śabdakośaḥ</span>
+          <h3 style="margin:2px 0 0;font-family:'EB Garamond',serif;font-size:20px;font-weight:700;color:#2F4257;">Dictionnaire sanskrit–français</h3>
+          <p style="margin:0;font-size:15px;line-height:1.6;color:#5E6F80;">168 entrées — tout le vocabulaire du cours, filtrable par IAST, sens ou devanāgarī, avec renvoi aux chapitres.</p>
+          <span style="margin-top:auto;align-self:flex-start;font-size:12.5px;font-weight:700;color:#7C5310;background:#F4E7C8;border:1px solid #E7D5A8;border-radius:999px;padding:5px 12px;">Consulter →</span>
+        </a>
+<a href="annexe-grammaire.dc.html" style="text-decoration:none;color:inherit;background:#FFFDF6;border:1px solid #E7DCC1;border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:8px;" style-hover="border-color:#E3A23C;">
+          <span lang="sa" style="font-family:'Tiro Devanagari Sanskrit','Noto Serif Devanagari',serif;font-size:23px;color:#A5701C;">व्याकरणम्</span>
+          <span style="font-style:italic;font-size:13.5px;color:#8A8064;">vyākaraṇam</span>
+          <h3 style="margin:2px 0 0;font-family:'EB Garamond',serif;font-size:20px;font-weight:700;color:#2F4257;">Glossaire grammatical</h3>
+          <p style="margin:0;font-size:15px;line-height:1.6;color:#5E6F80;">Écriture, nom, verbe, sandhi, composés : chaque notion définie et illustrée par le corpus.</p>
+          <span style="margin-top:auto;align-self:flex-start;font-size:12.5px;font-weight:700;color:#7C5310;background:#F4E7C8;border:1px solid #E7D5A8;border-radius:999px;padding:5px 12px;">Consulter →</span>
+        </a>
+<a href="annexe-conjugaisons.dc.html" style="text-decoration:none;color:inherit;background:#FFFDF6;border:1px solid #E7DCC1;border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:8px;" style-hover="border-color:#E3A23C;">
+          <span lang="sa" style="font-family:'Tiro Devanagari Sanskrit','Noto Serif Devanagari',serif;font-size:23px;color:#A5701C;">धातुरूपाणि</span>
+          <span style="font-style:italic;font-size:13.5px;color:#8A8064;">dhāturūpāṇi</span>
+          <h3 style="margin:2px 0 0;font-family:'EB Garamond',serif;font-size:20px;font-weight:700;color:#2F4257;">Tables de conjugaison</h3>
+          <p style="margin:0;font-size:15px;line-height:1.6;color:#5E6F80;">Les désinences essentielles et treize racines sous toutes leurs formes utiles.</p>
+          <span style="margin-top:auto;align-self:flex-start;font-size:12.5px;font-weight:700;color:#7C5310;background:#F4E7C8;border:1px solid #E7D5A8;border-radius:999px;padding:5px 12px;">Consulter →</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer style="background:#2F4257;color:#E9E2CF;">
+    <div style="max-width:1100px;margin:0 auto;padding:44px 28px;display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;">
+      <span lang="sa" style="font-family:'Tiro Devanagari Sanskrit','Noto Serif Devanagari',serif;font-size:34px;color:#E3A23C;">ॐ शान्तिः शान्तिः शान्तिः</span>
+      <span style="font-style:italic;font-size:14.5px;color:#B9C4CE;">oṃ śāntiḥ śāntiḥ śāntiḥ</span>
+      <p style="margin:8px 0 0;font-size:14.5px;line-height:1.6;color:#B9C4CE;max-width:64ch;">Le Refuge du Rishi — le sanskrit par la Māṇḍūkya Upaniṣad et les Kārikās de Gauḍapāda, dans la tradition du Vedānta Advaita.</p>
+      <p style="margin:0;font-size:13px;color:#8FA0AF;">Les questionnaires sont corrigés dans votre navigateur : aucun résultat n'est transmis.</p>
+    </div>
+  </footer>
+</div>
+</x-dc>
+</body>
+</html>
